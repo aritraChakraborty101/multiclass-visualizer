@@ -20,7 +20,12 @@ The application uses a hardcoded dataset with house features:
 ## Installation
 
 1. Clone or download this repository
-2. Install the required dependencies:
+2. Build a python virtual environment
+   ```bash
+   python -m venv venv
+   source venv/bin/activate
+   ```
+3. Install the required dependencies:
    ```bash
    pip install -r requirements.txt
    ```
